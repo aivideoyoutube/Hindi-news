@@ -1,0 +1,28 @@
+
+media:
+  input: uploads
+  output: /Hindi-news/uploads
+
+content:
+  - name: news
+    label: News Articles
+    type: file
+    path: data/news.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: category
+        type: string
+        required: true
+      - name: summary
+        type: text
+      - name: image
+        type: image
+      - name: date
+        type: date
+        required: true
+      - name: body
+        type: rich-text
